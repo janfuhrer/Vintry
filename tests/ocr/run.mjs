@@ -30,6 +30,8 @@ const { parseLabel } = await server.ssrLoadModule('/src/lib/parse.ts');
 const { extractLines, needsInvertedPass, betterPass, tiltOf, TILT_LIMIT, TILT_RESIDUAL } =
 	await server.ssrLoadModule('/src/lib/ocr-lines.ts');
 const worker = await createWorker(['eng', 'fra', 'deu'], 1, {
+	// the same result on every CPU; see worker.mjs
+	workerPath: fileURLToPath(new URL('worker.mjs', import.meta.url)),
 	langPath: `${root}static/ocr/lang`,
 	gzip: true
 });
