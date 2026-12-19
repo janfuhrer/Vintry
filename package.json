@@ -35,7 +35,7 @@
 	},
 	"dependencies": {
 		"@anthropic-ai/sdk": "^1.20.0",
-		"@simplewebauthn/server": "^14.2.0",
+		"@simplewebauthn/server": "^14.2.1",
 		"postgres": "^4.3.0",
 		"sharp": "^0.35.6",
 		"zod": "^4.6.7",
